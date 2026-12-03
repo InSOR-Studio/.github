@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/InSOR-Studio/.github/main/profile/insor-logo-horizontal-dark.svg">
+  <img alt="InSOR Studio" src="https://raw.githubusercontent.com/InSOR-Studio/.github/main/profile/insor-logo-horizontal-light.svg" width="300">
+</picture>
+
 ## InSOR Studio
 
 **In Search Of Recognition** — a small indie game studio. Two developers, pixel art and stories with a twist:
